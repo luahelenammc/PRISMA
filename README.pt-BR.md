@@ -6,6 +6,10 @@ PRISMA é um método independente para reconstrução documental, simulação ro
 
 [Entrada canônica (inglês)](PRISMA.md#first-use) · [Guia em português](docs/GUIA.pt-BR.md) · [Comissões funcionais adaptativas](docs/ADAPTIVE_FUNCTIONAL_COMMISSIONS.md) · [English](README.md) · [Limites públicos](PUBLIC_BOUNDARY.md)
 
+## Projetos irmãos
+
+Parte de uma família de quatro arquiteturas públicas independentes: [Moon Source](https://github.com/luahelenammc/Moon-Source) (governança de contexto e fontes) · [Moon Cortex](https://github.com/luahelenammc/Moon-Cortex) (sistemas de domínio aplicados) · [AOP](https://github.com/luahelenammc/Adaptive-Orchestration-Protocol) (orquestração da execução). [Explore os projetos irmãos e sua relação com este repositório](ECOSYSTEM.md) · [Atlas em português](https://github.com/luahelenammc/Moon-Cortex/blob/main/ECOSYSTEM.pt-BR.md). Cada projeto pode ser usado de forma independente; são pontes opcionais de método, não dependências.
+
 Use Lente para argumentos documentados; Máscara para ficção expressamente solicitada; Mesa para comparar perspectivas; Espelho mediante consentimento e fonte apropriada; Contraprova para testar falhas; Mundo para personagens e cânone; Recepção para hipóteses de leitura. Não é necessário montar uma mesa para uma pergunta simples.
 
 Estado: 0.2.0-rc.1, candidato público no código-fonte; sem tag separada, validação independente ou avaliação empírica. As duas distribuições offline incluem a API Python de referência determinística (`reference/gate.py` e `reference/commission.py`); o Skill ZIP também inclui a instrução e suas referências. Os arquivos não instalam uma skill, concedem ferramentas, criam agentes independentes nem autorizam escrita. [Pacote metodológico](releases/prisma-method.zip) · [Skill ZIP](releases/prisma-skill.zip) · [SHA-256](releases/SHA256SUMS).
