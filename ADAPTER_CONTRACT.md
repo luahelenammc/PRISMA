@@ -2,6 +2,8 @@
 
 A consumer keeps its own authoritative source, domain and rules. Register an adapter locally only when a real task benefits. Record local source/version, supported mode/class, opt-in or local mandate, sources and permitted knowledge, privacy restrictions, output destination, write authority and acceptance checks. Do not duplicate the core or treat a local copy as an independent release authority. Resolve current local sources before using a profile.
 
+An adapter may map a local task type to a small AFC commission template when distinct functions help. The template can identify useful contributions, eligible existing modes, local sources, and acceptance criteria; it is not an activated roster or a standing permission. Resolve the current source and all existing gates for each task. A local template cannot grant consent, authority, access, or writeback.
+
 | Generic field | Adaptation | Non-transferable authority |
 |---|---|---|
 | Documentary debate | Lens/Table/Counterproof; public sources | Evidence and position of the real person |
