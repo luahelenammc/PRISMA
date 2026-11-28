@@ -6,6 +6,10 @@ PRISMA is a standalone, model-neutral method for documentary reconstruction, cle
 
 [Start with the canonical method](PRISMA.md#first-use) · [Português](README.pt-BR.md) · [Architecture](ARCHITECTURE.md) · [Adapter contract](ADAPTER_CONTRACT.md) · [Adaptive functional commissions](docs/ADAPTIVE_FUNCTIONAL_COMMISSIONS.md) · [Public boundary](PUBLIC_BOUNDARY.md) · [Validation](docs/FIRST_RELEASE_AND_VALIDATION.md)
 
+## Sister projects
+
+Part of a family of four independent public architectures: [Moon Source](https://github.com/luahelenammc/Moon-Source) (context and source governance) · [Moon Cortex](https://github.com/luahelenammc/Moon-Cortex) (applied domain systems) · [AOP](https://github.com/luahelenammc/Adaptive-Orchestration-Protocol) (execution orchestration). [Explore the sister projects and how they relate to this repository](ECOSYSTEM.md). Each remains independently usable; these are optional method bridges, not dependencies.
+
 | Need | Mode |
 |---|---|
 | Reconstruct a documented argument | Lens |
