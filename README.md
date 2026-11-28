@@ -4,7 +4,7 @@
 
 PRISMA is a standalone, model-neutral method for documentary reconstruction, clearly labeled persona simulation, fictional character exploration, structured disagreement, and audience hypotheses. It adapts the representation to the field. It never acquires the authority of a source, a person, or an author's canon.
 
-[Start with the canonical method](PRISMA.md#first-use) · [Português](README.pt-BR.md) · [Architecture](ARCHITECTURE.md) · [Adapter contract](ADAPTER_CONTRACT.md) · [Public boundary](PUBLIC_BOUNDARY.md) · [Validation](docs/FIRST_RELEASE_AND_VALIDATION.md)
+[Start with the canonical method](PRISMA.md#first-use) · [Português](README.pt-BR.md) · [Architecture](ARCHITECTURE.md) · [Adapter contract](ADAPTER_CONTRACT.md) · [Adaptive functional commissions](docs/ADAPTIVE_FUNCTIONAL_COMMISSIONS.md) · [Public boundary](PUBLIC_BOUNDARY.md) · [Validation](docs/FIRST_RELEASE_AND_VALIDATION.md)
 
 | Need | Mode |
 |---|---|
@@ -16,8 +16,8 @@ PRISMA is a standalone, model-neutral method for documentary reconstruction, cle
 | Test characters within fictional canon | World |
 | Explore plausible audience readings | Reception |
 
-**First use:** provide `PRISMA.md` to an AI with access to the source, or attach the verified offline method ZIP if retrieval is unavailable. Explain the work, sources, authority and desired contrast. No automatic installation, independent agents, tool access, or writeback follows. The reference gate is deterministic and deliberately does not generate speech or decide truth.
+**First use:** provide `PRISMA.md` to an AI with access to the source, or attach the verified offline method ZIP if retrieval is unavailable. Explain the work, sources, authority and desired contrast. Both offline ZIPs include the deterministic Python reference API (`reference/gate.py` and `reference/commission.py`) alongside the method; the skill ZIP also includes `skills/prisma/SKILL.md` and its references. The archives do not install a skill, grant tool access, create independent agents, or authorize writeback. The reference gates do not generate speech or decide truth.
 
-Status: 0.1.0-rc.1; public release candidate, not independently validated or deployed as a service. Canonical entry: [PRISMA.md](PRISMA.md). Offline distributions: [method ZIP](releases/prisma-method.zip) · [skill ZIP](releases/prisma-skill.zip) · [SHA-256 checksums](releases/SHA256SUMS).
+Status: 0.2.0-rc.1 public source release candidate; not separately tagged, independently validated, or empirically evaluated. Canonical entry: [PRISMA.md](PRISMA.md). Offline distributions: [method ZIP](releases/prisma-method.zip) · [skill ZIP](releases/prisma-skill.zip) · [SHA-256 checksums](releases/SHA256SUMS).
 
 Created by Lua Helena Moon Martins Cardoso (Moon), with AI-assisted coauthorial development by Áurion. See [Licensing](LICENSING.md).

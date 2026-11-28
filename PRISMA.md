@@ -1,6 +1,6 @@
 # PRISMA — canonical method
 
-Version: 0.1.0-rc.1 · Status: public release candidate · Language: English
+Version: 0.2.0-rc.1 · Status: public source release candidate, not separately tagged · Language: English
 
 ## First use
 
@@ -32,7 +32,13 @@ Classify each perspective: public/historical person, fictional character, constr
 | World | Explore fictional characters, institutions, worlds | Canon, chronology, limited knowledge and authorial gates; candidate only |
 | Reception | Explore possible audience readings | Hypothesis, not prediction guarantee or access to someone's thoughts |
 
-Modes are composable but not interchangeable. Use the strongest applicable boundary. A Table does not inherently simulate personal identity; a Mask does not constitute independent deliberation. A named public Lens may be useful without mimicking a voice. A functional chair should not be passed off as a specific person.
+Assign one primary mode to each commission. A mission may compose separate commissions under different modes; each commission still passes its own gates and carries its own evidence labels. Use the strongest applicable boundary. A Table does not inherently simulate personal identity; a Mask does not constitute independent deliberation. A named public Lens may be useful without mimicking a voice. A functional chair should not be passed off as a specific person.
+
+## Conditional functional composition
+
+Compose temporary functional assignments only around an authorized, bounded mission with a named deliverable. A mission envelope records its objective, jurisdiction, sources inspected and gaps, output contract, boundaries and persistence decision. Each commission card names one function and question, uses one primary mode from the seven existing PRISMA modes, and records its mandate, allowed knowledge, output, criteria, dependencies and destination. Cards are output assignments, not agents or epistemic modes.
+
+Simple tasks remain direct after the mission's boundedness and authorization checks. No mission returns `no_eligible_mission`; no changed source and no useful backlog returns `no_source_delta`; unchanged source with useful backlog remains eligible. A denied resource, missing skill, or missing tool defers the affected work. Failed consent, privacy, scope, or authority gates block the affected commission. Unauthorized writes remain candidates; authorized mutations stay `pending_unverified` until preview, destination gate, runtime execution verification, and observed readback are supplied. A single model's multiple role cards are not independent. See [Adaptive Functional Commissions](docs/ADAPTIVE_FUNCTIONAL_COMMISSIONS.md) for the mission and card contract.
 
 ## Operational pipeline
 
@@ -57,4 +63,4 @@ Return question and jurisdiction, real sources inspected and missing, mode and c
 
 No internet: use available local source, identify limits; an unsourced named Lens is unavailable. No Moon Source: retain the standalone input, authority and receipt rules above. No separate agents: use transparent one-model perspectives. No consent: no Mirror. No source/canon: no assertion, only explicitly bounded generic hypothetical. No authorization: no mutation. No readback: pending. In simple tasks or no meaningful contrast, answer directly. Lack of a useful simulation is a valid outcome.
 
-The optional [reference gate](reference/gate.py) only checks declared preconditions; it does not validate human consent, source authenticity, medical facts, model outputs or actual remote mutation. Operator verification remains necessary.
+The optional [reference gate](reference/gate.py) and [commission gate](reference/commission.py) check caller-supplied preconditions; they do not validate human consent, source authenticity, medical facts, execution, model outputs, or actual remote mutation/readback. The runtime must supply execution verification and observed readback before a mutation can be accepted.
