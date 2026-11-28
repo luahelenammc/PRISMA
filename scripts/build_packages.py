@@ -12,7 +12,7 @@ def zip_bytes(members):
             z.writestr(zi,b,compresslevel=9)
     return bio.getvalue()
 def build():
-    roots=['README.md','README.pt-BR.md','PRISMA.md','ARCHITECTURE.md','ADAPTER_CONTRACT.md','PUBLIC_BOUNDARY.md','LICENSING.md','CHANGELOG.md']
+    roots=['README.md','README.pt-BR.md','ECOSYSTEM.md','PRISMA.md','ARCHITECTURE.md','ADAPTER_CONTRACT.md','PUBLIC_BOUNDARY.md','LICENSING.md','CHANGELOG.md']
     paths=[ROOT/x for x in roots]
     paths += [ROOT/x for x in ['reference/__init__.py','reference/gate.py','reference/commission.py']]
     paths += [p for d in ['docs','examples','LICENSES'] for p in (ROOT/d).rglob('*') if p.is_file()]
