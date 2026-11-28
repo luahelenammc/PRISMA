@@ -13,6 +13,7 @@ REFERENCE_FILES = (
     "reference/commission.py",
 )
 COMMISSION_DOC = "docs/ADAPTIVE_FUNCTIONAL_COMMISSIONS.md"
+MIGRATION_DOC = "docs/MIGRATION_AND_COMPATIBILITY.md"
 
 
 class PackageContractTests(unittest.TestCase):
@@ -21,6 +22,7 @@ class PackageContractTests(unittest.TestCase):
         with zipfile.ZipFile(archive) as z:
             names = set(z.namelist())
             self.assertIn(COMMISSION_DOC, names)
+            self.assertIn(MIGRATION_DOC, names)
             manifest = json.loads(z.read("MANIFEST.json"))
             self.assertEqual(manifest["version"], "0.2.0-rc.1")
             for path in REFERENCE_FILES:
@@ -28,6 +30,9 @@ class PackageContractTests(unittest.TestCase):
                 content = z.read(path)
                 self.assertEqual(content, (ROOT / path).read_bytes())
                 self.assertEqual(manifest["files"][path], hashlib.sha256(content).hexdigest())
+            migration = z.read(MIGRATION_DOC)
+            self.assertEqual(migration, (ROOT / MIGRATION_DOC).read_bytes())
+            self.assertEqual(manifest["files"][MIGRATION_DOC], hashlib.sha256(migration).hexdigest())
 
     def test_skill_archive_bundles_exact_reference_api_and_contract(self):
         archive = ROOT / "releases" / "prisma-skill.zip"
@@ -36,6 +41,7 @@ class PackageContractTests(unittest.TestCase):
             self.assertIn("prisma/SKILL.md", names)
             self.assertEqual(z.read("prisma/SKILL.md"), (ROOT / "skills/prisma/SKILL.md").read_bytes())
             self.assertIn("prisma/references/" + COMMISSION_DOC, names)
+            self.assertIn("prisma/references/" + MIGRATION_DOC, names)
             manifest = json.loads(z.read("prisma/references/MANIFEST.json"))
             self.assertEqual(manifest["version"], "0.2.0-rc.1")
             for path in REFERENCE_FILES:
@@ -44,6 +50,9 @@ class PackageContractTests(unittest.TestCase):
                 content = z.read(bundled_path)
                 self.assertEqual(content, (ROOT / path).read_bytes())
                 self.assertEqual(manifest["files"][path], hashlib.sha256(content).hexdigest())
+            migration = z.read("prisma/references/" + MIGRATION_DOC)
+            self.assertEqual(migration, (ROOT / MIGRATION_DOC).read_bytes())
+            self.assertEqual(manifest["files"][MIGRATION_DOC], hashlib.sha256(migration).hexdigest())
 
     def test_checksum_manifest_matches_both_archives(self):
         sums = ROOT / "releases" / "SHA256SUMS"
