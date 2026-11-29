@@ -10,10 +10,6 @@ PRISMA is a standalone, model-neutral method for documentary reconstruction, cle
 
 Part of a family of four independent public architectures: [Moon Source](https://github.com/luahelenammc/Moon-Source) (context and source governance) · [Moon Cortex](https://github.com/luahelenammc/Moon-Cortex) (applied domain systems) · [AOP](https://github.com/luahelenammc/Adaptive-Orchestration-Protocol) (execution orchestration). [Explore the sister projects and how they relate to this repository](ECOSYSTEM.md). Each remains independently usable; these are optional method bridges, not dependencies.
 
-<!-- MOON-AI-ECOSYSTEM-BOOTSTRAP -->
-**New to the Moon AI ecosystem?** Use the [Personalized AI Setup Bootstrap](https://github.com/luahelenammc/Moon-Cortex/blob/main/AI_ECOSYSTEM_BOOTSTRAP.md) for a clear introduction to the four architectures and recommendations grounded in your own available context.
-<!-- /MOON-AI-ECOSYSTEM-BOOTSTRAP -->
-
 | Need | Mode |
 |---|---|
 | Reconstruct a documented argument | Lens |
