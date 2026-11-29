@@ -10,10 +10,6 @@ PRISMA é um método independente para reconstrução documental, simulação ro
 
 Parte de uma família de quatro arquiteturas públicas independentes: [Moon Source](https://github.com/luahelenammc/Moon-Source) (governança de contexto e fontes) · [Moon Cortex](https://github.com/luahelenammc/Moon-Cortex) (sistemas de domínio aplicados) · [AOP](https://github.com/luahelenammc/Adaptive-Orchestration-Protocol) (orquestração da execução). [Explore os projetos irmãos e sua relação com este repositório](ECOSYSTEM.md) · [Atlas em português](https://github.com/luahelenammc/Moon-Cortex/blob/main/ECOSYSTEM.pt-BR.md). Cada projeto pode ser usado de forma independente; são pontes opcionais de método, não dependências.
 
-<!-- MOON-AI-ECOSYSTEM-BOOTSTRAP -->
-**Chegou agora ao ecossistema de IA Moon?** Use o [Bootstrap de Configuração Personalizada de IA](https://github.com/luahelenammc/Moon-Cortex/blob/main/AI_ECOSYSTEM_BOOTSTRAP.md) para conhecer as quatro arquiteturas e receber recomendações baseadas no contexto realmente disponível sobre você.
-<!-- /MOON-AI-ECOSYSTEM-BOOTSTRAP -->
-
 Use Lente para argumentos documentados; Máscara para ficção expressamente solicitada; Mesa para comparar perspectivas; Espelho mediante consentimento e fonte apropriada; Contraprova para testar falhas; Mundo para personagens e cânone; Recepção para hipóteses de leitura. Não é necessário montar uma mesa para uma pergunta simples.
 
 Estado: 0.2.0-rc.1, candidato público no código-fonte; sem tag separada, validação independente ou avaliação empírica. As duas distribuições offline incluem a API Python de referência determinística (`reference/gate.py` e `reference/commission.py`); o Skill ZIP também inclui a instrução e suas referências. Os arquivos não instalam uma skill, concedem ferramentas, criam agentes independentes nem autorizam escrita. [Pacote metodológico](releases/prisma-method.zip) · [Skill ZIP](releases/prisma-skill.zip) · [SHA-256](releases/SHA256SUMS).
