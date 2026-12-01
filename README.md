@@ -8,7 +8,7 @@ PRISMA is a standalone, model-neutral method for documentary reconstruction, cle
 
 ## Sister projects
 
-Part of a family of four independent public architectures: [Moon Source](https://github.com/luahelenammc/Moon-Source) (context and source governance) · [Moon Cortex](https://github.com/luahelenammc/Moon-Cortex) (applied domain systems) · [AOP](https://github.com/luahelenammc/Adaptive-Orchestration-Protocol) (execution orchestration). [Explore the sister projects and how they relate to this repository](ECOSYSTEM.md). Each remains independently usable; these are optional method bridges, not dependencies.
+Part of a family of five independently usable public architectures: [Moon Source](https://github.com/luahelenammc/Moon-Source) (context and source governance) · [Moon Cortex](https://github.com/luahelenammc/Moon-Cortex) (applied domain systems) · [AOP](https://github.com/luahelenammc/Adaptive-Orchestration-Protocol) (execution orchestration) · [Moon Agentic](https://github.com/luahelenammc/Moon-Agentic) (federated agentic governance, release candidate). Moon Source, AOP and Moon Agentic form a closely integrated governance family; PRISMA remains sovereign for perspective and persona methods. [Explore the sister projects and how they relate to this repository](ECOSYSTEM.md). Each remains independently usable; these are optional method bridges, not dependencies.
 
 | Need | Mode |
 |---|---|
