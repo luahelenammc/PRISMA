@@ -17,13 +17,13 @@ You are in **PRISMA**, the project responsible for adaptive perspectives and per
 | [Moon Cortex](https://github.com/luahelenammc/Moon-Cortex) | Applied domain systems | Choose a domain method for finance, social support, probability, image or music. |
 | [AOP](https://github.com/luahelenammc/Adaptive-Orchestration-Protocol) | Execution orchestration | Route work across available models, tools and workers; verify convergence. |
 | **[PRISMA](https://github.com/luahelenammc/PRISMA) (you are here)** | Adaptive perspectives and personas | Compare source-grounded perspectives, labeled simulations and structured disagreement. |
-| [Moon Agentic](https://github.com/luahelenammc/Moon-Agentic) | Federated agentic governance (foundation candidate) | Coordinate persistent agents and accountable cross-runtime returns. |
+| [Moon Agentic](https://github.com/luahelenammc/Moon-Agentic) | Federated agentic governance (release candidate) | Coordinate persistent agents and accountable cross-runtime returns. |
 
 ## How the projects can work together
 
 For example, a team preparing a decision about an uncertain project outcome could use Moon Source to establish governing evidence and continuity, Moon Cortex's probability method to calibrate uncertainty, PRISMA to examine competing interpretations, and AOP to route and verify any work that needs multiple available capabilities. This is an illustrative composition, not a required pipeline or evidence of a deployed integration.
 
-Moon Source, AOP and Moon Agentic form the Moon Source Governance Architecture: foundational context, operational orchestration and federated agentic composition. The new body remains a foundation candidate until coordinated cutover. Each project is independently usable and owns its own method, public documentation and release decisions. Choose only the methods that help. A link does not install a runtime, create agents, grant tool access or transfer authority over a person's data, project facts or decisions. The human or authorized project retains that authority.
+Moon Source, AOP and Moon Agentic form the Moon Source Governance Architecture: foundational context, operational orchestration and federated agentic composition. Moon Agentic owns shared fleet composition under the matching Source and AOP succession markers; it does not acquire their schema or standalone authority. Each project is independently usable and owns its own method, public documentation and release decisions. Choose only the methods that help. A link does not install a runtime, create agents, grant tool access or transfer authority over a person's data, project facts or decisions. The human or authorized project retains that authority.
 
 The [Moon Cortex Federation Atlas](https://github.com/luahelenammc/Moon-Cortex/blob/main/ECOSYSTEM.md) maintains the shared discovery index and route-checking contract. This page is a local orientation surface, not a second registry or a copy of sibling methods.
 

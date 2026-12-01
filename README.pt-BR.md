@@ -18,4 +18,4 @@ Criação humana: Lua Helena Moon Martins Cardoso (Moon). Desenvolvimento coauto
 
 ## Ecossistema Moon AI
 
-[Moon Source](https://github.com/luahelenammc/Moon-Source), [AOP](https://github.com/luahelenammc/Adaptive-Orchestration-Protocol) e [Moon Agentic](https://github.com/luahelenammc/Moon-Agentic) (fundação candidata) formam uma família integrada de governança contextual, operacional e agêntica. PRISMA e [Moon Cortex](https://github.com/luahelenammc/Moon-Cortex) são arquiteturas complementares, utilizáveis independentemente. [Mapa do ecossistema](ECOSYSTEM.md). Nenhum vínculo instala agentes ou transfere autoridade.
+[Moon Source](https://github.com/luahelenammc/Moon-Source), [AOP](https://github.com/luahelenammc/Adaptive-Orchestration-Protocol) e [Moon Agentic](https://github.com/luahelenammc/Moon-Agentic) (versão candidata) formam uma família integrada de governança contextual, operacional e agêntica. PRISMA e [Moon Cortex](https://github.com/luahelenammc/Moon-Cortex) são arquiteturas complementares, utilizáveis independentemente. [Mapa do ecossistema](ECOSYSTEM.md). Nenhum vínculo instala agentes ou transfere autoridade.
