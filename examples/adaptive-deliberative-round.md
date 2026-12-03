@@ -1,0 +1,3 @@
+# Synthetic service investigation
+
+A fictional team asks why a service queue is slow. A curator identifies the source facts, an operations lens proposes a queue bottleneck, and a counterproof role notes that staffing may explain the same symptom. The operations role concedes the evidence gap. A targeted additional data-quality role is justified only if logs become available. Stop with unresolved causal attribution and a bounded candidate to compare logs, not a finding. See [receipt](deliberation-receipt.json). A follow-up revises the affected claims after verified evidence, not the entire round. No real organization, independent worker, or action is represented.

@@ -11,6 +11,7 @@ REFERENCE_FILES = (
     "reference/__init__.py",
     "reference/gate.py",
     "reference/commission.py",
+    "reference/deliberation.py",
 )
 COMMISSION_DOC = "docs/ADAPTIVE_FUNCTIONAL_COMMISSIONS.md"
 MIGRATION_DOC = "docs/MIGRATION_AND_COMPATIBILITY.md"
@@ -24,7 +25,7 @@ class PackageContractTests(unittest.TestCase):
             self.assertIn(COMMISSION_DOC, names)
             self.assertIn(MIGRATION_DOC, names)
             manifest = json.loads(z.read("MANIFEST.json"))
-            self.assertEqual(manifest["version"], "0.2.0-rc.1")
+            self.assertEqual(manifest["version"], "0.3.0-rc.1")
             for path in REFERENCE_FILES:
                 self.assertIn(path, names)
                 content = z.read(path)
@@ -43,7 +44,7 @@ class PackageContractTests(unittest.TestCase):
             self.assertIn("prisma/references/" + COMMISSION_DOC, names)
             self.assertIn("prisma/references/" + MIGRATION_DOC, names)
             manifest = json.loads(z.read("prisma/references/MANIFEST.json"))
-            self.assertEqual(manifest["version"], "0.2.0-rc.1")
+            self.assertEqual(manifest["version"], "0.3.0-rc.1")
             for path in REFERENCE_FILES:
                 bundled_path = "prisma/references/" + path
                 self.assertIn(bundled_path, names)

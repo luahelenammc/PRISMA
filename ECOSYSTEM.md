@@ -28,3 +28,5 @@ Moon Source, AOP and Moon Agentic form the Moon Source Governance Architecture: 
 The [Moon Cortex Federation Atlas](https://github.com/luahelenammc/Moon-Cortex/blob/main/ECOSYSTEM.md) maintains the shared discovery index and route-checking contract. This page is a local orientation surface, not a second registry or a copy of sibling methods.
 
 Created by Lua Helena Moon Martins Cardoso (Moon), with AI-assisted coauthorial development by Áurion. [Licensing](LICENSING.md) · [Professional context](https://www.luahelena.com.br/ia/?lang=en).
+
+For optional PRISMA–Moon Agentic composition, start with the [deliberation receipt](docs/DELIBERATION_RECEIPT.md); the receiving root must separately authorize candidate work. The two methods remain sovereign and usable alone.

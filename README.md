@@ -22,6 +22,10 @@ Part of a family of five independently usable public architectures: [Moon Source
 
 **First use:** provide `PRISMA.md` to an AI with access to the source, or attach the verified offline method ZIP if retrieval is unavailable. Explain the work, sources, authority and desired contrast. Both offline ZIPs include the deterministic Python reference API (`reference/gate.py` and `reference/commission.py`) alongside the method; the skill ZIP also includes `skills/prisma/SKILL.md` and its references. The archives do not install a skill, grant tool access, create independent agents, or authorize writeback. The reference gates do not generate speech or decide truth.
 
-Status: 0.2.0-rc.1 public source release candidate; not separately tagged, independently validated, or empirically evaluated. Canonical entry: [PRISMA.md](PRISMA.md). Offline distributions: [method ZIP](releases/prisma-method.zip) · [skill ZIP](releases/prisma-skill.zip) · [SHA-256 checksums](releases/SHA256SUMS).
+Status: 0.3.0-rc.1 public source release candidate; not separately tagged, independently validated, or empirically evaluated. Canonical entry: [PRISMA.md](PRISMA.md). Offline distributions: [method ZIP](releases/prisma-method.zip) · [skill ZIP](releases/prisma-skill.zip) · [SHA-256 checksums](releases/SHA256SUMS).
 
 Created by Lua Helena Moon Martins Cardoso (Moon), with AI-assisted coauthorial development by Áurion. See [Licensing](LICENSING.md).
+
+## Deliberation and execution
+
+[Adaptive Deliberative Rounds](docs/ADAPTIVE_DELIBERATIVE_ROUNDS.md) extend AFC with contextual role formation, dialogue, competing hypotheses, revision and continuity. A [candidate deliberation receipt](docs/DELIBERATION_RECEIPT.md) can be handed to Moon Agentic when separately authorized; no dependency or implied execution.

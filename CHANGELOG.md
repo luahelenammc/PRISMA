@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.3.0-rc.1 · 2026-12-02
+
+Add optional ADR over AFC: contextual roles, deliberative topologies, targeted revision, continuity, candidate-only bridge receipt and structural checks. No runtime, independence or efficacy claim. Derived from authorial multi-perspective experimentation; only generic mechanisms are public.
+
 ## 0.2.0-rc.1 · 2026-11-28
 
 Additive conditional functional commissions around bounded missions and named deliverables. Retains the seven existing representation modes and reference gate, adds deterministic commission gating, explicit no-mission/no-source-delta/defer/block/candidate/pending-unverified states, competency coverage, and execution/readback acceptance conditions. Package builder and skill references include the canonical commission contract and reference API. Public source release candidate; not separately tagged, independently validated, or empirically evaluated.

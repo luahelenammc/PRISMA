@@ -1,0 +1,9 @@
+# Deliberation receipt · deliberation-receipt/1
+
+PRISMA owns the meaning of this optional handoff. It is a candidate record, not a mission envelope, grant, authentication credential or trigger. Existing PRISMA evidence, mode, privacy and consent gates remain in force. Use opaque authorized references rather than restricted source content. The domain owns facts and decisions.
+
+Required fields: contract, round_id, revision, source_refs, objective, realization (simulated | delegated | mixed), contributions, disagreements, decision, candidate_work, stop_reason. Optional prior_receipt_ref links continuity. Each contribution has role_id, realization, claim_refs and evidence_refs; actual delegated execution additionally needs an observed execution_ref. An execution reference is not proof of epistemic independence. Each candidate work unit has work_id, purpose, required_capabilities, acceptance_criteria. No candidate grants authority. A decision is candidate | unresolved | no_delta; no_delta cannot include proposed work. Preserve uncertainty, evidence classes and objections in the ordinary receipt; references must resolve on the authorized surface.
+
+Moon Agentic may map eligible candidate work to its composition method after the originating root separately authorizes the task and the Source/AOP gates pass. The receiver returns evidence and disposition using the existing return bus, including round_id, revision, work_id and receipt reference as correlation metadata, not a new transport. Reconsider only the affected claims, and preserve source versions and disagreement. Unknown or incompatible contract holds only dependent work. A purely simulated receipt may suggest work but cannot assert it was executed.
+
+Reference validation is structural and deliberately non-authorizing. See `reference/deliberation.py` and the synthetic example; neither runs a model, tools, agents or writes.

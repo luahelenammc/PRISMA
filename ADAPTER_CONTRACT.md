@@ -15,3 +15,5 @@ An adapter may map a local task type to a small AFC commission template when dis
 | Clinical/high-risk education | Authorized generic synthetic roles only | Patient data, records, diagnosis, legal or clinical judgment |
 
 No private profile or corpus is exported by an adapter. No default activation for every task. Version pins describe the actual retrieved release. If unavailable, use the supplied candidate only with accurate state. For an authorized write, the local source's gate and readback rule applies. Without a writeback mandate, output remains a candidate.
+
+ADR adapters may choose deliberative interaction patterns and carry a versioned candidate receipt. Actual execution and resource admission remain outside PRISMA. Unknown realization or missing evidence never becomes verified independence.
