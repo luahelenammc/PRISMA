@@ -108,3 +108,5 @@ A request to reformat one supplied sentence has no distinct functions to compose
 ## Use and references
 
 For first use, state the objective, source boundary, audience, destination, and whether the output is a candidate. Ask for AFC only when composition adds value; otherwise use the smallest useful existing mode or answer directly. See [the canonical method](../PRISMA.md), [representation modes](REPRESENTATION_MODES.md), [adapter contract](../ADAPTER_CONTRACT.md), and [public boundary](../PUBLIC_BOUNDARY.md).
+
+For interactive deliberation rather than simple production composition, see [Adaptive Deliberative Rounds](ADAPTIVE_DELIBERATIVE_ROUNDS.md). Existing AFC gates continue to apply per role.

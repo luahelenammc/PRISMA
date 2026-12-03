@@ -1,6 +1,6 @@
 # PRISMA — canonical method
 
-Version: 0.2.0-rc.1 · Status: public source release candidate, not separately tagged · Language: English
+Version: 0.3.0-rc.1 · Status: public source release candidate, not separately tagged · Language: English
 
 ## First use
 
@@ -64,3 +64,7 @@ Return question and jurisdiction, real sources inspected and missing, mode and c
 No internet: use available local source, identify limits; an unsourced named Lens is unavailable. No Moon Source: retain the standalone input, authority and receipt rules above. No separate agents: use transparent one-model perspectives. No consent: no Mirror. No source/canon: no assertion, only explicitly bounded generic hypothetical. No authorization: no mutation. No readback: pending. In simple tasks or no meaningful contrast, answer directly. Lack of a useful simulation is a valid outcome.
 
 The optional [reference gate](reference/gate.py) and [commission gate](reference/commission.py) check caller-supplied preconditions; they do not validate human consent, source authenticity, medical facts, execution, model outputs, or actual remote mutation/readback. The runtime must supply execution verification and observed readback before a mutation can be accepted.
+
+## Adaptive deliberative rounds
+
+When contributions materially need to interact, extend AFC with [ADR](docs/ADAPTIVE_DELIBERATIVE_ROUNDS.md): contextual constitution, targeted dialogue, adaptive topology, material revision, continuity and bounded closure. Use the optional [deliberation receipt](docs/DELIBERATION_RECEIPT.md) for candidate work, including optional Moon Agentic integration. No new representation mode, authority, runtime or mandatory dependency.

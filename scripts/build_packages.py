@@ -6,18 +6,18 @@ FIXED=(2026,11,28,0,0,0)
 def sha(b): return hashlib.sha256(b).hexdigest()
 def zip_bytes(members):
     bio=io.BytesIO()
-    with zipfile.ZipFile(bio,'w',compression=zipfile.ZIP_DEFLATED,compresslevel=9) as z:
+    with zipfile.ZipFile(bio,'w',compression=zipfile.ZIP_STORED) as z:
         for name,b in sorted(members.items()):
-            zi=zipfile.ZipInfo(name,FIXED); zi.compress_type=zipfile.ZIP_DEFLATED; zi.external_attr=0o100644<<16
-            z.writestr(zi,b,compresslevel=9)
+            zi=zipfile.ZipInfo(name,FIXED); zi.compress_type=zipfile.ZIP_STORED; zi.external_attr=0o100644<<16
+            z.writestr(zi,b)
     return bio.getvalue()
 def build():
     roots=['README.md','README.pt-BR.md','ECOSYSTEM.md','PRISMA.md','ARCHITECTURE.md','ADAPTER_CONTRACT.md','PUBLIC_BOUNDARY.md','LICENSING.md','CHANGELOG.md']
     paths=[ROOT/x for x in roots]
-    paths += [ROOT/x for x in ['reference/__init__.py','reference/gate.py','reference/commission.py']]
+    paths += [ROOT/x for x in ['reference/__init__.py','reference/gate.py','reference/commission.py','reference/deliberation.py']]
     paths += [p for d in ['docs','examples','LICENSES'] for p in (ROOT/d).rglob('*') if p.is_file()]
     method={p.relative_to(ROOT).as_posix():p.read_bytes() for p in paths}
-    manifest={'version':'0.2.0-rc.1','files':{k:sha(v) for k,v in sorted(method.items())}}
+    manifest={'version':'0.3.0-rc.1','files':{k:sha(v) for k,v in sorted(method.items())}}
     method['MANIFEST.json']=(json.dumps(manifest,indent=2,sort_keys=True)+'\n').encode()
     skill={'prisma/SKILL.md':(ROOT/'skills/prisma/SKILL.md').read_bytes()}
     skill.update({'prisma/references/'+k:v for k,v in method.items()})

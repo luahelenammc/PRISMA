@@ -1,0 +1,47 @@
+{
+  "contract": "deliberation-receipt/1",
+  "round_id": "synthetic-service-review",
+  "revision": 1,
+  "source_refs": [
+    "synthetic:service-spec@1"
+  ],
+  "objective": "Compare explanations for a fictional service delay",
+  "realization": "simulated",
+  "contributions": [
+    {
+      "role_id": "evidence-curator",
+      "realization": "simulated",
+      "claim_refs": [
+        "candidate:queue"
+      ],
+      "evidence_refs": [
+        "synthetic:service-spec@1"
+      ]
+    },
+    {
+      "role_id": "counterproof",
+      "realization": "simulated",
+      "claim_refs": [
+        "candidate:staffing"
+      ],
+      "evidence_refs": []
+    }
+  ],
+  "disagreements": [
+    "causal attribution remains unresolved"
+  ],
+  "decision": "unresolved",
+  "candidate_work": [
+    {
+      "work_id": "compare-logs",
+      "purpose": "Check which explanation fits synthetic logs",
+      "required_capabilities": [
+        "authorized_read"
+      ],
+      "acceptance_criteria": [
+        "Record provenance and counterexamples"
+      ]
+    }
+  ],
+  "stop_reason": "Missing authorized evidence"
+}
